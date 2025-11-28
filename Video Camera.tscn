@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://dmq3nc2k3i8cf"]
+
+[ext_resource type="Script" uid="uid://umfrk0x62wwm" path="res://Video Camera/video_camera.gd" id="1_o0h5g"]
+
+[node name="Video Camera" type="Node3D"]
+script = ExtResource("1_o0h5g")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]

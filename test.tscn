@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://dk306yd804tx3"]
+
+[ext_resource type="PackedScene" uid="uid://dmq3nc2k3i8cf" path="res://Video Camera/Video Camera.tscn" id="1_8flw6"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_c5f23"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(2.9404001, 0, 0, 0, 0.384336, 0, 0, 0, 3.6379776, 0, 0, 0)
+mesh = SubResource("BoxMesh_c5f23")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.76772934, 0, 0, 0, 2.8602147, 0, 0, 0, 1.1147583, 0, 0, 0)
+mesh = SubResource("BoxMesh_c5f23")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.7550759, 0.65563744, 0, -0.65563744, 0.7550759, 0, 3.2926147, 2.9625978)
+shadow_enabled = true
+
+[node name="Video Camera" parent="." instance=ExtResource("1_8flw6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2525015, 2.7809076)
